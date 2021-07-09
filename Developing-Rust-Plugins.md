@@ -1,6 +1,6 @@
 Welcome to the jilms_island wiki!
 
-Rust servers use Oxide plugin framework to expose Rust functionality to plugin customization.  This setup is part of server admin.  Plugins are developed mainly in c# against the available Rust API exposed by Oxide..
+Rust servers use Oxide plugin framework to expose Rust functionality to plugin customization.  This setup is part of server admin.  Plugins are developed mainly in c# and can easily be loaded copying .cs files to a specific file path.
 
 # Rust API
 https://umod.org/documentation/games/rust
